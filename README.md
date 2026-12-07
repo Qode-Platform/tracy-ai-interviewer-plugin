@@ -146,6 +146,14 @@ Remaining steps:
 
 Docs: [Custom MCP connectors](https://docs.mistral.ai/vibe/work/connectors/mcp-connectors), [Connectors](https://docs.mistral.ai/vibe/work/connectors), [Skills](https://docs.mistral.ai/vibe/work/skills). Read 2026-11-17.
 
+## What participants are told
+
+The host must tell participants before inviting them or sharing a link that Tracy AI Interviewer is an AI system and that the interview is recorded and transcribed for the host. For video interviews with integrity signals enabled, the host must explain that they check whether a face stays in frame, with a pop-up when it does not; on a computer they also require a full-screen window and warn about leaving the interview tab or window. They also detect extra screens. Audio interviews have no integrity signals. The skills show this disclosure to the host with the draft and invitation or public-link preview before approval, including for practice runs.
+
+Product invitations and join pages identify the AI interviewer and disclose recording. The join pages also explain transcription and that participants can stop at any time. The interview opening repeats the AI and recording notice; the video room displays a recording indicator and the relevant integrity prompts. The host must provide the disclosure to people receiving a shared link and obtain any required consent. Approval in this plugin is the host's approval, not participant consent. See the [terms](https://tracyinterview.ai/terms#data).
+
+The [privacy policy](https://tracyinterview.ai/privacy#retention) says interview recordings and transcripts are kept according to the customer's instructions and Data Processing Agreement, and deleted or returned on termination within 60 days. There is no single fixed interview retention period stated here. The join page shows a retention period when the operator has configured one.
+
 ## Approval and data
 
 Review the draft and tool preview before approving interview creation, invitations, or enabling a public link. Invitations use addresses you provide. A practice run uses an interview result; the first three results are free, with no card needed.
