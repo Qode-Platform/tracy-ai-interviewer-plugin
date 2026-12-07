@@ -1,7 +1,7 @@
 {
   "name": "tracy-ai-interviewer",
   "description": "Run recorded AI video or audio interviews with Tracy AI Interviewer. Hosts must tell participants about AI, recording and enabled video integrity checks (full-screen, face in frame, tab changes and extra screens) before inviting or sharing a link.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "author": {
     "name": "Qode"
   },
@@ -15,7 +15,6 @@
     "./skills/tracy-invite-people",
     "./skills/tracy-read-results"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://tracyinterview.ai/privacy",
   "supportUrl": "https://tracyinterview.ai/support",
   "documentationUrl": "https://tracyinterview.ai/help/claude",
